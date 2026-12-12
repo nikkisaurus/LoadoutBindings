@@ -14,13 +14,13 @@ function private:GetBindingSetNames()
 end
 
 function private:InitializeGUI()
-	local tabFrame = PlayerSpellsFrame.TalentsFrame
+	local tabFrame = PlayerSpellsFrame.TalentsFrame.HeroTalentsContainer.ExpandedContainer
 
 	private:InitializeLoadouts()
 
 	local group = AceGUI:Create("InlineGroup")
 	group.frame:SetParent(tabFrame)
-	group:SetPoint("TOP", 0, -25)
+	group:SetPoint("TOP", tabFrame, "BOTTOM", 0, -25)
 	group.frame:SetFrameStrata("DIALOG")
 	group:SetWidth(200)
 	group:SetHeight(200)
